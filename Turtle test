@@ -1,0 +1,26 @@
+import turtle
+
+x1 = float(input("Enter x-coordinate for Point 1"))
+y1 = float(input("Enter y-coordinate for Point 1"))
+x2 = float(input("Enter x-coordinate for Point 2"))
+y2 = float(input("Enter x-coordinate for Point 2"))
+
+distance = ((x2 - x1) ** 2 + (y2 - y1) ** 2) ** .5
+
+drawer = turtle_Turtle()
+turtle.Screen()
+drawer.penup()
+drawer.goto(x1, y1)
+drawer.pendown()
+drawer.write("Maybe", font=("Times", 12))
+drawer.goto(x2, y2) # draw a line to (x2, y2)
+drawer.write("Test", font=("Times", 12))
+
+drawer.penup()
+drawer.goto((x1 + x2) / 2, (y1 + y2) / 2) 
+drawer.write(distance, font=("Times", 12))
+
+drawer.goto(x3, y3)
+drawer.pendown()
+drawer.write("Turtle code sucks")
+turtle.done()
